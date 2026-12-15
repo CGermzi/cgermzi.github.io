@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cgermzi.caperefer",
+        "sha256_cert_fingerprints": ["AC:CE:26:83:F7:6B:FC:80:66:47:9E:5B:27:42:E3:95:BC:90:1E:8D:16:5E:02:48:9D:CB:7C:5D:EF:54:B2:3F"]
+      }
+    }]
