@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.cgermzi.caperefer",
-        "sha256_cert_fingerprints": ["AC:CE:26:83:F7:6B:FC:80:66:47:9E:5B:27:42:E3:95:BC:90:1E:8D:16:5E:02:48:9D:CB:7C:5D:EF:54:B2:3F"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cgermzi.caperefer",
+    "sha256_cert_fingerprints": [
+      "44:34:E2:69:DF:10:83:06:DF:51:3A:DF:43:1B:28:4A:07:62:81:06:52:B7:32:D2:68:14:86:80:C6:7E:35:EE",
+      "AC:CE:26:83:F7:6B:FC:80:66:47:9E:5B:27:42:E3:95:BC:90:1E:8D:16:5E:02:48:9D:CB:7C:5D:EF:54:B2:3F"
+    ]
+  }
+}]
